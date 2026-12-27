@@ -1,3 +1,88 @@
+/* Home page look: paste at the END of styles/styles.css */
+:root {
+  --navy: #0d1b2a;
+  --mint: #5fd6a4;
+}
+
+main .hero {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: 460px;
+  padding: 64px 24px;
+  background-color: var(--navy);
+}
+
+main .hero > div {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+main .hero h1 {
+  max-width: 17ch;
+  margin: 0;
+  color: white;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1.08;
+}
+
+main .hero p {
+  max-width: 46ch;
+  margin: 24px 0 0;
+  color: #d5dee8;
+}
+
+main .hero a.button.primary {
+  border-color: var(--mint);
+  background-color: var(--mint);
+  color: var(--navy);
+}
+
+main .hero a.button.primary:hover,
+main .hero a.button.primary:focus-visible {
+  border-color: white;
+  background-color: white;
+  color: var(--navy);
+}
+
+main .columns.stats > div {
+  align-items: flex-start;
+  gap: 24px;
+}
+
+main .columns.stats h3,
+main .columns.stats p {
+  margin: 0;
+}
+
+main .cards > ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+}
+
+main .cards > ul > li {
+  border-color: #d5dee8;
+  border-radius: 8px;
+}
+
+main .cards .cards-card-body {
+  margin: 24px;
+}
+
+main .cards h3 {
+  margin-top: 0;
+}
+
+main > .section.cards-container {
+  margin: 0;
+  padding: 48px 0;
+  background-color: #eef3f7;
+}
+
+main > .section.cards-container h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+}
 /*
  * Copyright 2020 Adobe. All rights reserved.
  * This file is licensed to you under the Apache License, Version 2.0 (the "License");
